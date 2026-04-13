@@ -1,4 +1,5 @@
-Hallo Stefanie! Ich hoffe, du hattest bisher einen schönen Tag! Hier hab ich was geändert
+HEAD
+Hier ist ein kleiner Virus!
 Goodbye
 See you later Alligator
 Ich denke, ich bleibe doch noch eine Weile!
